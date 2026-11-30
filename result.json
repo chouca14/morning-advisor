@@ -1,6 +1,9 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "changed": true,
-  "sports": [],
-  "message": "Good morning Guilhem, no sport looks possible today."
+  "sports": [
+    "bike",
+    "ski"
+  ],
+  "message": "Good morning Guilhem, today the suggested activities are bike and skiing. In Nyon, it looks good for cycling from 1 PM: around 8 degrees, a light wind of 6 knots, and no rain for at least 3 hours. In Champéry, there are 51 centimeters of snow and a sunny day ahead."
 }
