@@ -1,10 +1,7 @@
 {
-  "date": "2026-12-01",
-  "sports": [
-    "ski"
-  ],
+  "date": "2026-12-04",
+  "sports": [],
   "yesterday": [
-    "bike",
     "ski"
   ]
 }
